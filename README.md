@@ -1,7 +1,7 @@
 # ![STO Wallet Icon](https://img.icons8.com/fluency/48/000000/wallet.png) Documentação da API STO Wallet
 
 > [!NOTE]
-> **Versão:** 1.0.0 | **Autor:** Manus AI | **Data:** 08 de Fevereiro de 2026
+> **Versão:** 1.0.0 | **Autor:** [ム] Menezes | **Data:** 08 de Fevereiro de 2026
 
 ## 1. Visão Geral
 
